@@ -15,5 +15,5 @@ To actually see the desktop, you can use VNC Viewer, and put the IP address from
 # Transferring files
 You can use scp to transfer a file or directory across to the Pi:
 ```
-ssh path/to/file pi@ip::/home/pi/Documents/.
+scp path/to/file pi@ip::/home/pi/Documents/.
 ```
