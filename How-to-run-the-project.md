@@ -1,11 +1,13 @@
-First, get the IP of the pi. Type the following command in the terminal and look for wlan0:
-```
-ifconfig
-```
-
-Then, run the following commands in the terminal, which should open a browser with the camera feed:
+First, run the following commands in a terminal:
 ```
 cd /path/to/repo
-python3 run.py
-chromium-browser --app=http://<IP>:8000
+python distance_server.py
 ```
+
+Next, in a new terminal, run the following:
+```
+cd /path/to/repo
+python run.py
+```
+
+In a browser, visit the following url: http://localhost:8000
