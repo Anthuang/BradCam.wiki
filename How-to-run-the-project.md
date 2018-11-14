@@ -11,3 +11,8 @@ python run.py
 ```
 
 In a browser, visit the following url: http://localhost:8000
+
+For demo purposes, open a terminal and run:
+```
+chromium-browser --kiosk http://localhost:8000
+```
